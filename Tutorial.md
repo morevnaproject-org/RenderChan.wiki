@@ -32,7 +32,7 @@ When you get all require software installed, make sure all the mentioned tools a
 
 Let’s take a look at the contents of the ‘tutorial’ directory.
 
-![](https://raw.githubusercontent.com/wiki/morevnaproject/remake/tutorial-090.png)
+![](https://user-images.githubusercontent.com/35303790/59503567-278b1b80-8eba-11e9-9456-fe24f08feae2.png)
 
 
 
