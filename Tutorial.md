@@ -33,6 +33,8 @@ When you get all require software installed, make sure all the mentioned tools a
 Let’s take a look at the contents of the ‘tutorial’ directory.
 
 ![](https://raw.githubusercontent.com/wiki/morevnaproject/remake/tutorial-090.png)
+![](file:///home/km2/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%20%D0%BE%D1%82%202019-06-14%2015-28-11.png)
+
 
 ### project.conf
 
